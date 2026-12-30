@@ -1,0 +1,15 @@
+[package]
+name = "rust-persistent-job-queue"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8"
+clap = { version = "4", features = ["derive"] }
+fs2 = "0.4"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal", "time", "sync"] }
+
+[dev-dependencies]
+tempfile = "3"

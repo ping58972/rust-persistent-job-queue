@@ -1,0 +1,43 @@
+{
+  "name": "Persistent Rust Job Queue",
+  "summary": "A loopback HTTP service that runs bounded background jobs and recovers interrupted work from SQLite.",
+  "repository": "https://github.com/ping58972/rust-persistent-job-queue",
+  "skills": [
+    "Rust",
+    "Tokio",
+    "Axum",
+    "SQLite",
+    "REST API",
+    "Concurrency",
+    "Recovery Testing"
+  ],
+  "measured_result": "A process-kill test completed 4/4 jobs after restart, retried the two interrupted jobs, and returned HTTP 429 when the queue was full.",
+  "test_count": 2,
+  "test_environment": "Rust 1.101.0, macOS 26.7.3, Apple M4",
+  "ai_assisted": true,
+  "entry_point": "cargo build --locked --release",
+  "source_evidence": [
+    {
+      "skill": "REST API",
+      "implementation": "src/main.rs"
+    },
+    {
+      "skill": "Bounded concurrency",
+      "implementation": "src/lib.rs"
+    },
+    {
+      "skill": "Persistence and recovery",
+      "implementation": "src/lib.rs"
+    },
+    {
+      "skill": "Process testing",
+      "implementation": "scripts/restart_demo.py"
+    }
+  ],
+  "assets": [
+    "docs/results.txt",
+    "docs/results.png",
+    "docs/architecture.png",
+    "docs/demo.mp4"
+  ]
+}

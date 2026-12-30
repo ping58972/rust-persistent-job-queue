@@ -1,0 +1,5 @@
+Two workers claimed two jobs, two remained queued.
+A fifth submission received HTTP 429 at the four-job capacity.
+Killed the server while two jobs were running.
+After restart, 4/4 jobs finished with results [1, 4, 9, 16].
+Attempt counts [2, 2, 1, 1] confirm two interrupted jobs were retried.
